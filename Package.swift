@@ -31,8 +31,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "WavebrookNetSignal",
-            url: "https://resources.wavebrook.com/sdk/ios/WavebrookNetSignal-1.0.2.xcframework.zip",
-            checksum: "cabdaddbd2494ebb78b9a34fae38ec487213dc02af4833df1ffe3215c5e3528b"
+            url: "https://resources.wavebrook.com/sdk/ios/WavebrookNetSignal-1.0.3.xcframework.zip",
+            checksum: "a32ac099e779f01ebb3230c7f9df9ba98f801c35c7ad4115f88a791af8e93f67"
         ),
         .binaryTarget(
             name: "WavebrookAdapterCellRebel",
@@ -46,8 +46,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "WavebrookAdapterRootlake",
-            url: "https://resources.wavebrook.com/sdk/ios/WavebrookAdapterRootlake-1.1.2.0.xcframework.zip",
-            checksum: "f5a7186bef9782f794340a9348fcebeca029746e03594f04fb792f9f452ac4ad"
+            url: "https://resources.wavebrook.com/sdk/ios/WavebrookAdapterRootlake-1.1.3.0.xcframework.zip",
+            checksum: "23024a34c529eb1e9004532180d6f22472069d5763563560ebf8539c98211333"
         ),
         .binaryTarget(
             name: "IPinfoKit",
